@@ -1,18 +1,17 @@
-fifo
-First In First Out
-• General Description:
-• Processes that arrive earlier have higher priority
-• PF
-• P = r, where r is the amount of time or real-time the process has 
-spent in the system
-• DM
-• Non-preemptive
-• AR
-• Random choice among processes arrive at exactly the same time
-sjf
+_**fifo **_ none preemptive
+For fifo algorithms, it obey the rule of first one arrive first one got run and finish first. 
+The waiting time = start time - arrivel time.
+benefits:
+easy to program and clear. 
+weakness:
+long average waiting time so it is not high effciency 
+``_**SRT**_`` preemptive
+SRT is shortest reaning time first
+The waiting time = start time - arrivel time. ( or + the left over part after context switch)
+benefits:
+takes less time than the fifo 
+weakness:
+takes some extra context switches. 
+harder than the fifo 
 
-srt
 
-rr
-
-ml
